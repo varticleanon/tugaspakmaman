@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="25dp">
+
+    <TextView android:text="NEW RECORD" android:textStyle="bold" android:textSize="18sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40dp" android:letterSpacing="0.1"/>
+
+    <EditText android:id="@+id/etNIS" android:layout_width="match_parent" android:layout_height="50dp" android:hint="NIS" android:inputType="number" android:backgroundTint="#000" android:layout_marginBottom="20dp"/>
+    <EditText android:id="@+id/etNama" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Full Name" android:backgroundTint="#000" android:layout_marginBottom="20dp"/>
+    <EditText android:id="@+id/etNilai" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Grade Value" android:inputType="number" android:backgroundTint="#000" android:layout_marginBottom="40dp"/>
+
+    <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="55dp" android:text="SUBMIT" android:backgroundTint="#000000" android:textColor="#FFFFFF" />
+</LinearLayout>

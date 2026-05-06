@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="25dp"
+    android:gravity="center_vertical">
+    <TextView android:text="DELETE RECORD" android:textStyle="bold" android:layout_gravity="center" android:layout_marginBottom="50dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etHapusNIS" android:layout_width="match_parent" android:layout_height="50dp" android:hint="NIS to Remove" android:backgroundTint="#000"/>
+    <Button android:id="@+id/btnDelete" android:layout_width="match_parent" android:layout_height="55dp" android:text="DELETE PERMANENTLY" android:backgroundTint="#000" android:textColor="#FFF" android:layout_marginTop="30dp"/>
+    <TextView android:text="*This action cannot be undone." android:textColor="#999" android:textSize="12sp" android:layout_gravity="center" android:layout_marginTop="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>

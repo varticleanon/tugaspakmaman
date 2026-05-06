@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="25dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="STUDENT\nDATABASE"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:lineHeight="36sp"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardMenuSimpan"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="2dp"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ADD NEW RECORD" android:layout_gravity="center_vertical" android:layout_marginStart="20dp" android:textStyle="bold" android:letterSpacing="0.1" android:textColor="#000000"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardMenuTampil"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="2dp"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VIEW ALL DATA" android:layout_gravity="center_vertical" android:layout_marginStart="20dp" android:textStyle="bold" android:letterSpacing="0.1" android:textColor="#000000"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardMenuCari"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="2dp"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SEARCH" android:layout_gravity="center_vertical" android:layout_marginStart="20dp" android:textStyle="bold" android:letterSpacing="0.1" android:textColor="#000000"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardMenuEdit"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="2dp"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MODIFY DATA" android:layout_gravity="center_vertical" android:layout_marginStart="20dp" android:textStyle="bold" android:letterSpacing="0.1" android:textColor="#000000"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardMenuHapus"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="2dp"
+        android:layout_marginBottom="30dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="REMOVE DATA" android:layout_gravity="center_vertical" android:layout_marginStart="20dp" android:textStyle="bold" android:letterSpacing="0.1" android:textColor="#000000"/>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/btnKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="EXIT"
+        android:backgroundTint="#000000"
+        android:textColor="#FFFFFF"
+        android:letterSpacing="0.2"
+        app:cornerRadius="0dp"/>
+</LinearLayout>

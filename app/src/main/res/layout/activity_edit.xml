@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="25dp">
+    <TextView android:text="UPDATE RECORD" android:textStyle="bold" android:layout_marginBottom="30dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etEditNIS" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Target NIS" android:backgroundTint="#000"/>
+    <EditText android:id="@+id/etNewNama" android:layout_width="match_parent" android:layout_height="50dp" android:hint="New Name" android:backgroundTint="#000" android:layout_marginTop="15dp"/>
+    <EditText android:id="@+id/etNewNilai" android:layout_width="match_parent" android:layout_height="50dp" android:hint="New Grade" android:backgroundTint="#000" android:layout_marginTop="15dp"/>
+    <Button android:id="@+id/btnUpdate" android:layout_width="match_parent" android:layout_height="55dp" android:text="UPDATE" android:backgroundTint="#444" android:textColor="#FFF" android:layout_marginTop="30dp" />
+</LinearLayout>

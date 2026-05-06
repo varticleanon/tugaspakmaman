@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="25dp">
+    <TextView android:text="FIND DATA" android:textStyle="bold" android:layout_marginBottom="30dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etCari" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Enter NIS" android:backgroundTint="#000"/>
+    <Button android:id="@+id/btnCariData" android:layout_width="match_parent" android:layout_height="55dp" android:text="SEARCH" android:backgroundTint="#000" android:layout_marginTop="20dp" />
+    <TextView android:id="@+id/tvHasilCari" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40dp" android:textSize="16sp" android:textColor="#000"/>
+</LinearLayout>
